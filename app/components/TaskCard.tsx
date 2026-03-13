@@ -1,7 +1,7 @@
 import React from "react";
 import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
 
-import { Task } from "./types";
+import { Task } from "./_types";
 
 interface TaskCardProps {
   task: Task;
